@@ -1,0 +1,7 @@
+Welcome to the blocklists wiki!
+This will be a collection of different block lists and information about blocking ads and nasties.
+The current multi-blocklist.txt can be imported into ublock origin. The file can be used in a hosts file by 
+replacing all the 0.0.0.0 entries with 127.0.0.1 and then copying 
+the contents and pasting it to the etc/hosts file. 
+The hosts method does not require any adblock plugins or extensions to work.
+
